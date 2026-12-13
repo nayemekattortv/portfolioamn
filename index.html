@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Abdul Mannan Nayem – Digital Marketing Expert and Entrepreneur</title>
+<meta name="description" content="Personal portfolio of Abdul Mannan Nayem, a Bangladeshi digital marketing expert and entrepreneur building products, media and automation tools.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f7f3;--bg2:#e6efe8;--card:#fff;--ink:#0e2a22;--mute:#4d645b;--line:#cfdcd3;--green:#0a6b4d;--sun:#e8412f;--gold:#f0b429;--on-sun:#fff;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a1f19;--bg2:#0f2a22;--card:#12312a;--ink:#eaf3ee;--mute:#9db5aa;--line:#24473d;--green:#3fc79a;--sun:#ff6a55;--gold:#f5c04a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0a1f19;--bg2:#0f2a22;--card:#12312a;--ink:#eaf3ee;--mute:#9db5aa;--line:#24473d;--green:#3fc79a;--sun:#ff6a55;--gold:#f5c04a;color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "Instrument Sans",system-ui,sans-serif;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+h1,h2,h3{font-family:"Bricolage Grotesque","Instrument Sans",system-ui,sans-serif;line-height:1.05;margin:0;letter-spacing:-.02em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:14px;height:64px}
+.brand{font:800 20px "Bricolage Grotesque",sans-serif;text-decoration:none;margin-right:auto}
+.brand i{display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--sun);margin-right:8px}
+nav{display:flex;gap:4px}
+nav a{padding:8px 12px;border-radius:99px;text-decoration:none;font-size:15px;color:var(--mute);transition:.2s}
+nav a:hover,nav a.on{background:var(--bg2);color:var(--ink)}
+.icon-btn{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;font-size:17px}
+#menu{display:none}
+@media(max-width:760px){#menu{display:block}nav{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;background:var(--bg);padding:10px 22px 16px;border-bottom:1px solid var(--line)}nav.open{display:flex}}
+.hero{position:relative;padding:72px 0 88px;overflow:hidden}
+.sun{position:absolute;right:-90px;top:30px;width:min(58vw,460px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,var(--gold),var(--sun) 62%);transform:translate(var(--sx,0),var(--sy,0));transition:transform .5s cubic-bezier(.2,.7,.2,1);opacity:.95}
+.hero .wrap{position:relative}
+.hero h1{font-size:clamp(46px,10.5vw,118px);font-weight:800;max-width:9.5em}
+.hero h1 span{display:block;animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.hero h1 span:nth-child(2){animation-delay:.12s}.hero h1 span:nth-child(3){animation-delay:.24s}
+@keyframes rise{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+.lede{max-width:34em;margin:26px 0 0;font-size:clamp(18px,2.4vw,22px);color:var(--ink)}
+.role{margin-top:14px;color:var(--mute);min-height:1.6em}
+.role b{color:var(--green);font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 22px;border-radius:99px;border:2px solid var(--ink);text-decoration:none;font-weight:600;transition:transform .2s,background .2s,color .2s}
+.btn:hover{transform:translateY(-3px)}
+.btn.main{background:var(--ink);color:var(--bg)}
+.btn.sun{background:var(--sun);border-color:var(--sun);color:var(--on-sun)}
+section{padding:84px 0}
+section.alt{background:var(--bg2)}
+h2{font-size:clamp(32px,6vw,56px);font-weight:800;margin-bottom:12px}
+.sub{color:var(--mute);max-width:36em;margin:0 0 38px}
+.about{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:start}
+.about p{margin:0 0 16px}
+.facts{background:var(--card);border:1px solid var(--line);border-radius:28px 28px 28px 6px;padding:24px;display:grid;gap:16px}
+.facts div{display:grid;gap:2px}.facts small{color:var(--mute);font-size:14px}.facts strong{font-weight:600}
+@media(max-width:760px){.about{grid-template-columns:1fr}}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.sk{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px}
+.sk:nth-child(2){border-radius:6px 22px 22px 22px}.sk:nth-child(3){border-radius:22px 6px 22px 22px}
+.sk h3{font-size:22px;margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{padding:6px 13px;border-radius:99px;background:var(--bg2);font-size:15px;transition:.2s}
+.sk:hover .chip{background:color-mix(in srgb,var(--green) 16%,var(--bg2))}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.f{padding:9px 18px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:15px;cursor:pointer;transition:.2s}
+.f[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:var(--bg)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px;align-items:start}
+.card{background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s;--mx:50%;--my:0%}
+.card:hover{transform:translateY(-4px);border-color:var(--green)}
+.card.open{border-color:var(--sun);box-shadow:0 18px 40px -22px var(--sun)}
+.card[hidden]{display:none}
+.card button{all:unset;box-sizing:border-box;display:block;width:100%;padding:24px;cursor:pointer;background:radial-gradient(240px circle at var(--mx) var(--my),color-mix(in srgb,var(--gold) 26%,transparent),transparent 70%)}
+.card button:focus-visible{outline:3px solid var(--gold);outline-offset:-3px}
+.tag{font-size:14px;color:var(--green);font-weight:600}
+.card h3{font-size:25px;margin:6px 0 8px}
+.card p{margin:0;color:var(--mute);font-size:16px}
+.plus{float:right;width:30px;height:30px;border-radius:50%;background:var(--bg2);display:grid;place-items:center;font-size:20px;transition:transform .3s,background .3s}
+.card.open .plus{transform:rotate(45deg);background:var(--sun);color:var(--on-sun)}
+.more{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s ease}
+.card.open .more{grid-template-rows:1fr}
+.more>div{overflow:hidden}
+.more ul{margin:0;padding:0 24px 24px 42px;color:var(--ink);font-size:16px}
+.more li{margin-bottom:6px}
+.tl{position:relative;margin:0;padding:0 0 0 28px;list-style:none;border-left:3px solid var(--line)}
+.tl li{position:relative;padding-bottom:36px}
+.tl li::before{content:"";position:absolute;left:-39px;top:6px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:4px solid var(--sun)}
+.tl li:first-child::before{background:var(--sun)}
+.tl time{color:var(--mute);font-size:15px}
+.tl h3{font-size:24px;margin:2px 0 2px}.tl .co{color:var(--green);font-weight:600}.tl p{margin:8px 0 0;max-width:40em}
+.hl{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.hl div{padding:24px;border-radius:22px;background:var(--card);border:1px solid var(--line)}
+.hl b{display:block;font:800 22px "Bricolage Grotesque",sans-serif;margin-bottom:6px;line-height:1.15}
+.hl span{color:var(--mute);font-size:16px}
+.contact{background:var(--green);color:#fff;border-radius:36px;padding:clamp(28px,6vw,64px);position:relative;overflow:hidden}
+.contact h2{color:#fff;max-width:9em}
+.contact p{max-width:30em;margin:0 0 30px;color:#e6f6ee}
+.cl{display:grid;gap:12px;max-width:520px}
+.cl a,.cl button{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 20px;border-radius:18px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);color:#fff;text-decoration:none;font:inherit;font-weight:600;cursor:pointer;text-align:left;transition:background .2s,transform .2s}
+.cl a:hover,.cl button:hover{background:rgba(255,255,255,.24);transform:translateX(6px)}
+.cl small{font-weight:400;opacity:.8}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .contact{background:#0f3a2e}}
+:root[data-theme="dark"] .contact{background:#0f3a2e}
+footer{padding:36px 0 48px;color:var(--mute);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="brand" href="#top"><i></i>Nayem</a>
+<nav id="nav" aria-label="Sections"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#highlights">Highlights</a><a href="#contact">Contact</a></nav>
+<button class="icon-btn" id="theme" aria-label="Switch light or dark theme">◐</button>
+<button class="icon-btn" id="menu" aria-label="Open menu" aria-expanded="false">≡</button>
+</div></header>
+<main id="top">
+<div class="hero"><div class="sun" id="sun" aria-hidden="true"></div>
+<div class="wrap">
+<h1><span>Abdul Mannan</span><span>Nayem</span></h1>
+<p class="lede">I help Bangladeshi brands, youth and first-time founders get seen online, and I build the tools that keep them growing.</p>
+<p class="role">Digital Marketing Expert and Entrepreneur, working in <b id="rot">content</b></p>
+<div class="cta"><a class="btn sun" href="tel:+8801750056652">Call 01750056652</a><a class="btn main" href="mailto:abdulmannannayem@gmail.com">Send an email</a><a class="btn" href="#projects">See my work</a></div>
+</div></div>
+<section id="about"><div class="wrap about">
+<div><h2>Marketing with a newsroom’s discipline</h2>
+<p>I run SMARTIFY Bangladesh, a digital entrepreneurship and technology venture for Bangladeshi youth and entrepreneurs. My work covers content, social media, automation and AI-powered tools built for the local market.</p>
+<p>My newsroom time at Ekattor TV taught me to find the story fast, say it clearly and publish on deadline. I bring the same habits to every campaign and product I ship.</p></div>
+<div class="facts"><div><small>Based in</small><strong>Bangladesh</strong></div><div><small>Languages</small><strong>Bangla and English</strong></div><div><small>Venture</small><strong>SMARTIFY Bangladesh</strong></div><div><small>Focus</small><strong>Marketing, content, automation, AI tools</strong></div></div>
+</div></section>
+<section id="skills" class="alt"><div class="wrap">
+<h2>What I do</h2><p class="sub">Three areas I work in every week.</p>
+<div class="skills">
+<div class="sk"><h3>Marketing and content</h3><div class="chips"><span class="chip">Digital marketing strategy</span><span class="chip">Social media management</span><span class="chip">Content creation</span><span class="chip">YouTube channel growth</span><span class="chip">Facebook and Instagram</span></div></div>
+<div class="sk"><h3>Automation and AI</h3><div class="chips"><span class="chip">Social media automation</span><span class="chip">Meta API workflows</span><span class="chip">Google Workspace scripts</span><span class="chip">Telegram bots</span><span class="chip">AI-powered tools</span></div></div>
+<div class="sk"><h3>Business and media</h3><div class="chips"><span class="chip">Entrepreneurship</span><span class="chip">Product thinking</span><span class="chip">News production</span><span class="chip">Editorial writing</span><span class="chip">Bangla and English copy</span></div></div>
+</div></div></section>
+<section id="projects"><div class="wrap">
+<h2>Projects</h2><p class="sub">Tap a card to see what it does.</p>
+<div class="filters" role="group" aria-label="Filter projects"></div>
+<div class="grid" id="grid"></div>
+</div></section>
+<section id="experience" class="alt"><div class="wrap">
+<h2>Experience</h2><p class="sub">Newest first.</p>
+<ol class="tl">
+<li><time>Ongoing</time><h3>Founder</h3><div class="co">SMARTIFY Bangladesh</div><p>Building digital products, media and marketing systems for Bangladeshi youth and entrepreneurs, from a YouTube news channel to business tools and AI bots.</p></li>
+<li><time>July 2026 to November 2026</time><h3>Executive, News Department</h3><div class="co">Ekattor TV</div><p>Worked inside a live television newsroom, handling the daily flow of stories under broadcast deadlines.</p></li>
+</ol></div></section>
+<section id="highlights"><div class="wrap">
+<h2>Highlights</h2><p class="sub">Milestones so far.</p>
+<div class="hl">
+<div><b>Founded SMARTIFY Bangladesh</b><span>A venture serving youth and entrepreneurs.</span></div>
+<div><b>Launched SMARTIFY NETWORK</b><span>A YouTube channel for Bangladesh business and tech news.</span></div>
+<div><b>Shipped six products</b><span>Dashboards, bots, a ledger app and an AI studio.</span></div>
+<div><b>Worked in a TV newsroom</b><span>Executive in the News Department at Ekattor TV.</span></div>
+</div></div></section>
+<section id="contact"><div class="wrap"><div class="contact">
+<h2>Let’s build something</h2>
+<p>Have a campaign, a channel or a product idea? Call, write or message me on WhatsApp.</p>
+<div class="cl">
+<a href="tel:+8801750056652"><span>01750056652<br><small>Call</small></span><span>☎</span></a>
+<a href="mailto:abdulmannannayem@gmail.com"><span>abdulmannannayem@gmail.com<br><small>Email</small></span><span>✉</span></a>
+<a href="https://wa.me/8801750056652" target="_blank" rel="noopener"><span>Message on WhatsApp<br><small>01750056652</small></span><span>💬</span></a>
+<button id="copy" type="button"><span>Copy email address<br><small id="cs">Saves it to your clipboard</small></span><span>⧉</span></button>
+</div></div></div></section>
+</main>
+<footer><div class="wrap"><span>© 2026 Abdul Mannan Nayem</span><span>Digital Marketing Expert and Entrepreneur</span></div></footer>
+<script>
+const P=[
+{t:"SMARTIFY NETWORK",c:"Media",d:"A YouTube news channel on Bangladesh business and technology.",l:["Business and tech news for a Bangladeshi audience","Run under the SMARTIFY brand","Built on a repeatable content workflow"]},
+{t:"InteLL",c:"Product",d:"A stock market dashboard for the DSE and CSE.",l:["Real-time backend for market data","Freemium plans priced in BDT","Made for Bangladeshi investors"]},
+{t:"SMARTIFY Small Bizz",c:"Product",d:"Invoice and due ledger for small shops, in Bangla and English.",l:["Invoices and a digital bakis khata","Runs in the browser with no sign-up","Bilingual interface"]},
+{t:"GPE-AI",c:"Automation",d:"An educational Telegram bot with Bengali-language teaching.",l:["Production-ready bot architecture","Lessons designed around Bengali pedagogy","Delivered inside Telegram"]},
+{t:"Social media automation",c:"Automation",d:"Scheduled posting to Instagram and Facebook.",l:["Google Workspace as the content hub","Meta API for publishing","Cuts manual posting work"]},
+{t:"AI Fashion Studio",c:"Product",d:"A web platform that makes model-wearing-the-product photos.",l:["Built with Next.js and Supabase","Claude directs the shoot, an image model renders it","Photos stored in Google Drive"]}
+];
+const g=document.getElementById('grid'),fb=document.querySelector('.filters');
+P.forEach((p,i)=>{const e=document.createElement('article');e.className='card';e.dataset.c=p.c;
+e.innerHTML=`<button type="button" aria-expanded="false" aria-controls="m${i}"><span class="plus" aria-hidden="true">+</span><span class="tag">${p.c}</span><h3>${p.t}</h3><p>${p.d}</p></button><div class="more" id="m${i}"><div><ul>${p.l.map(x=>`<li>${x}</li>`).join('')}</ul></div></div>`;
+const b=e.querySelector('button');
+b.onclick=()=>{const o=e.classList.toggle('open');b.setAttribute('aria-expanded',o)};
+e.addEventListener('pointermove',ev=>{const r=e.getBoundingClientRect();e.style.setProperty('--mx',ev.clientX-r.left+'px');e.style.setProperty('--my',ev.clientY-r.top+'px')});
+g.appendChild(e)});
+['All','Media','Product','Automation'].forEach((n,i)=>{const f=document.createElement('button');f.className='f';f.type='button';f.textContent=n;f.setAttribute('aria-pressed',i==0);
+f.onclick=()=>{fb.querySelectorAll('.f').forEach(x=>x.setAttribute('aria-pressed',x==f));g.querySelectorAll('.card').forEach(c=>c.hidden=n!='All'&&c.dataset.c!=n)};fb.appendChild(f)});
+const sun=document.getElementById('sun');
+addEventListener('pointermove',e=>{if(scrollY>700)return;sun.style.setProperty('--sx',(e.clientX/innerWidth-.5)*-50+'px');sun.style.setProperty('--sy',(e.clientY/innerHeight-.5)*-50+'px')});
+const W=['content','social media','automation','AI-powered tools','news and media'],r=document.getElementById('rot');let k=0;
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches)setInterval(()=>{k=(k+1)%W.length;r.textContent=W[k]},2200);
+const rt=document.documentElement,tb=document.getElementById('theme');
+tb.onclick=()=>{const d=rt.dataset.theme?rt.dataset.theme=='dark':matchMedia('(prefers-color-scheme:dark)').matches;rt.dataset.theme=d?'light':'dark'};
+const nv=document.getElementById('nav'),mb=document.getElementById('menu');
+mb.onclick=()=>{const o=nv.classList.toggle('open');mb.setAttribute('aria-expanded',o)};
+nv.querySelectorAll('a').forEach(a=>a.onclick=()=>{nv.classList.remove('open');mb.setAttribute('aria-expanded',false)});
+const links=[...nv.querySelectorAll('a')];
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')=='#'+e.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+document.querySelectorAll('section').forEach(s=>io.observe(s));
+document.getElementById('copy').onclick=async()=>{const s=document.getElementById('cs');
+try{await navigator.clipboard.writeText('abdulmannannayem@gmail.com');s.textContent='Copied'}catch(e){s.textContent='Copy failed. Select the email above instead.'}
+setTimeout(()=>s.textContent='Saves it to your clipboard',2200)};
+</script>
+</body>
+</html>
